@@ -96,11 +96,11 @@ flutter {
 
 dependencies {
     // WindowCompat.enableEdgeToEdge (1.17+); the plugins already pull in this version.
-    implementation("androidx.core:core:1.18.0")
+    implementation("androidx.core:core:1.20.0")
     // Formats caller numbers and names a foreign caller's country on the call screen.
-    implementation("com.googlecode.libphonenumber:libphonenumber:8.13.50")
+    implementation("com.googlecode.libphonenumber:libphonenumber:9.0.46")
     // CallOpenTrace reports from Kotlin; the BoM firebase_core's plugin uses (its FirebaseSDKVersion).
-    implementation(platform("com.google.firebase:firebase-bom:34.19.0"))
+    implementation(platform("com.google.firebase:firebase-bom:35.3.0"))
     implementation("com.google.firebase:firebase-crashlytics")
     testImplementation("junit:junit:4.13.2")
 }
