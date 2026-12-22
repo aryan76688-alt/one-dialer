@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One Recorder: sideloaded companion. Records both sides of a call through a shell helper it
+     starts over Wireless debugging, so One Dialer (the Play app) can record calls without it. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Setup's Battery row: asks to stay out of battery optimisation so the service isn't stopped. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Both sides: talks to Wireless debugging and to the shell helper on 127.0.0.1 (shell/). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Granted by the helper's first start (pm grant), so One Recorder can switch Wireless
+         debugging on after a reboot and start the helper again. -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- Experimental Start without Wi-Fi only (shell/NoWifiStart.kt): a local-only hotspot gives
+         mDNS a network to find Wireless debugging on. Asked for only when that switch is turned on. -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:usesPermissionFlags="neverForLocation"
+        tools:targetApi="33" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"
+        android:maxSdkVersion="32" />
+
+    <!-- hasSigningCertificate on One Dialer needs to see it. -->
+    <queries>
+        <package android:name="com.syedarhamraza.onedialer" />
+        <!-- Logs and report's Email: finding the email apps. -->
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:theme="@style/Recorder">
+
+        <activity
+            android:name=".SetupActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ConsentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LogsActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".RecordingService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Saves a phone call recorded by the shell helper (both sides of the call)" />
+        </service>
+
+        <receiver
+            android:name=".shell.ShellReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".shell.NoWifiStart$Service"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Starts the call recording helper after a reboot without Wi-Fi (experimental, user-enabled)" />
+        </service>
+
+        <!-- Every few hours while paired: starts the recording helper again if it stopped. -->
+        <service
+            android:name=".shell.Watchdog"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!-- Optional auto pairing: reads Settings' pairing code, then switches itself off. -->
+        <service
+            android:name=".shell.PairingAccessibilityService"
+            android:exported="false"
+            android:label="@string/auto_pair_service"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/pairing_accessibility" />
+        </service>
+
+        <!-- Exported for One Dialer's call(); every method checks its signing certificate. -->
+        <provider
+            android:name=".RecordingsProvider"
+            android:authorities="com.syedarhamraza.onedialer.recorder.recordings"
+            android:exported="true" />
+
+        <!-- Hands the player or share target one file through a URI grant. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/recording_paths" />
+        </provider>
+    </application>
+</manifest>

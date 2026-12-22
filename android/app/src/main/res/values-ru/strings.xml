@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_incoming">Входящие вызовы</string>
+    <string name="channel_incoming_quiet">Входящие вызовы (без звука)</string>
+    <string name="channel_ongoing">Текущие вызовы</string>
+    <string name="channel_missed">Пропущенные вызовы</string>
+    <string name="unknown">Неизвестный</string>
+    <string name="conference_call">Конференц-связь</string>
+    <string name="unknown_caller">Неизвестный абонент</string>
+    <string name="announce_calling">Звонит %1$s</string>
+    <!-- Not shown: this file's language code (en, it, de...), so the call announcement picks a voice that speaks it. -->
+    <string name="tts_language">ru</string>
+    <string name="incoming_call">Входящий вызов</string>
+    <string name="island_incoming">Входящий</string>
+    <string name="decline">Отклонить</string>
+    <string name="answer">Ответить</string>
+    <string name="ongoing_call">Текущий вызов</string>
+    <string name="on_hold">На удержании</string>
+    <string name="calling_ellipsis">Вызов…</string>
+    <string name="island_calling">Вызов</string>
+    <string name="hang_up">Завершить</string>
+    <string name="speaker">Динамик</string>
+    <string name="speaker_off">Выкл. динамик</string>
+    <string name="missed_call">Пропущенный вызов</string>
+    <string name="private_contact">Личный контакт</string>
+    <plurals name="missed_calls">
+        <item quantity="one">%d пропущенный вызов</item>
+        <item quantity="few">%d пропущенных вызова</item>
+        <item quantity="many">%d пропущенных вызовов</item>
+        <item quantity="other">%d пропущенного вызова</item>
+    </plurals>
+    <string name="missed_latest">Последний: %1$s</string>
+    <string name="call_back">Перезвонить</string>
+    <string name="message">Сообщение</string>
+    <string-array name="quick_replies">
+        <item>Не могу говорить. Что случилось?</item>
+        <item>Сейчас перезвоню.</item>
+        <item>Перезвоню позже.</item>
+        <item>Не могу говорить. Перезвонишь позже?</item>
+    </string-array>
+    <string name="widget_quick_dial_label">Панель быстрого доступа</string>
+    <string name="widget_quick_dial_desc">Клавиатура, вызовы, контакты и поиск прямо с рабочего стола</string>
+    <string name="widget_favorites_label">Быстрые контакты</string>
+    <string name="widget_favorites_desc">Нажмите на избранный контакт, чтобы сразу позвонить</string>
+    <string name="widget_keypad">Клавиатура</string>
+    <string name="widget_calls">Вызовы</string>
+    <string name="widget_contacts">Контакты</string>
+    <string name="widget_search">Поиск</string>
+    <string name="widget_quick_contacts">Быстрые контакты</string>
+    <string name="widget_no_favorites">Нажмите, чтобы открыть контакты</string>
+    <string name="widget_refresh">Обновить контакты</string>
+    <string name="contacts_app_name">Контакты</string>
+    <string name="shortcut_new_contact">Новый контакт</string>
+</resources>

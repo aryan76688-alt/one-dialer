@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_contacts_launcher"
+        android:shortcutId="new_contact"
+        android:shortcutLongLabel="@string/shortcut_new_contact"
+        android:shortcutShortLabel="@string/shortcut_new_contact">
+        <intent
+            android:action="android.intent.action.INSERT"
+            android:data="content://com.android.contacts/contacts"
+            android:targetClass="com.syedarhamraza.dialer.MainActivity"
+            android:targetPackage="com.syedarhamraza.onedialer" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_incoming">Eingehende Anrufe</string>
+    <string name="channel_incoming_quiet">Eingehende Anrufe (leise)</string>
+    <string name="channel_ongoing">Laufende Anrufe</string>
+    <string name="channel_missed">Verpasste Anrufe</string>
+    <string name="unknown">Unbekannt</string>
+    <string name="conference_call">Telefonkonferenz</string>
+    <string name="unknown_caller">Unbekannter Anrufer</string>
+    <string name="announce_calling">%1$s ruft an</string>
+    <!-- Not shown: this file's language code (en, it, de...), so the call announcement picks a voice that speaks it. -->
+    <string name="tts_language">de</string>
+    <string name="incoming_call">Eingehender Anruf</string>
+    <string name="island_incoming">Eingehend</string>
+    <string name="decline">Ablehnen</string>
+    <string name="answer">Annehmen</string>
+    <string name="ongoing_call">Laufender Anruf</string>
+    <string name="on_hold">Gehalten</string>
+    <string name="calling_ellipsis">Wird angerufen…</string>
+    <string name="island_calling">Anruf</string>
+    <string name="hang_up">Auflegen</string>
+    <string name="speaker">Lautsprecher</string>
+    <string name="speaker_off">Lautsprecher aus</string>
+    <string name="missed_call">Verpasster Anruf</string>
+    <string name="private_contact">Privater Kontakt</string>
+    <plurals name="missed_calls">
+        <item quantity="one">%d verpasster Anruf</item>
+        <item quantity="other">%d verpasste Anrufe</item>
+    </plurals>
+    <string name="missed_latest">Zuletzt: %1$s</string>
+    <string name="call_back">Zurückrufen</string>
+    <string name="message">Nachricht</string>
+    <string-array name="quick_replies">
+        <item>Ich kann gerade nicht sprechen. Worum geht es?</item>
+        <item>Ich rufe dich gleich zurück.</item>
+        <item>Ich rufe dich später an.</item>
+        <item>Ich kann gerade nicht sprechen. Kannst du mich später anrufen?</item>
+    </string-array>
+    <string name="widget_quick_dial_label">Schnellwahl-Leiste</string>
+    <string name="widget_quick_dial_desc">Tastenfeld, Anrufe, Kontakte oder Suche direkt vom Startbildschirm öffnen</string>
+    <string name="widget_favorites_label">Schnellkontakte</string>
+    <string name="widget_favorites_desc">Favoriten auf dem Startbildschirm antippen und sofort anrufen</string>
+    <string name="widget_keypad">Tastenfeld</string>
+    <string name="widget_calls">Anrufe</string>
+    <string name="widget_contacts">Kontakte</string>
+    <string name="widget_search">Suche</string>
+    <string name="widget_quick_contacts">Schnellkontakte</string>
+    <string name="widget_no_favorites">Tippen zum Öffnen</string>
+    <string name="widget_refresh">Kontakte aktualisieren</string>
+    <string name="contacts_app_name">Kontakte</string>
+    <string name="shortcut_new_contact">Neuer Kontakt</string>
+</resources>

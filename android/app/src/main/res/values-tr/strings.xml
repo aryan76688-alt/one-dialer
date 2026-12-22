@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_incoming">Gelen aramalar</string>
+    <string name="channel_incoming_quiet">Gelen aramalar (sessiz)</string>
+    <string name="channel_ongoing">Devam eden aramalar</string>
+    <string name="channel_missed">Cevapsız aramalar</string>
+    <string name="unknown">Bilinmiyor</string>
+    <string name="conference_call">Konferans araması</string>
+    <string name="unknown_caller">Bilinmeyen arayan</string>
+    <string name="announce_calling">%1$s arıyor</string>
+    <!-- Not shown: this file's language code (en, it, de...), so the call announcement picks a voice that speaks it. -->
+    <string name="tts_language">tr</string>
+    <string name="incoming_call">Gelen arama</string>
+    <string name="island_incoming">Gelen</string>
+    <string name="decline">Reddet</string>
+    <string name="answer">Yanıtla</string>
+    <string name="ongoing_call">Devam eden arama</string>
+    <string name="on_hold">Beklemede</string>
+    <string name="calling_ellipsis">Aranıyor…</string>
+    <string name="island_calling">Aranıyor</string>
+    <string name="hang_up">Kapat</string>
+    <string name="speaker">Hoparlör</string>
+    <string name="speaker_off">Hoparlör kapalı</string>
+    <string name="missed_call">Cevapsız arama</string>
+    <string name="private_contact">Özel kişi</string>
+    <plurals name="missed_calls">
+        <item quantity="one">%d cevapsız arama</item>
+        <item quantity="other">%d cevapsız arama</item>
+    </plurals>
+    <string name="missed_latest">Son: %1$s</string>
+    <string name="call_back">Geri ara</string>
+    <string name="message">Mesaj</string>
+    <string-array name="quick_replies">
+        <item>Şu an konuşamıyorum. Ne oldu?</item>
+        <item>Hemen geri arayacağım.</item>
+        <item>Seni sonra arayacağım.</item>
+        <item>Şu an konuşamıyorum. Sonra arar mısın?</item>
+    </string-array>
+    <string name="widget_quick_dial_label">Hızlı arama çubuğu</string>
+    <string name="widget_quick_dial_desc">Ana ekrandan Tuş takımı, Aramalar, Kişiler veya Aramayı açın</string>
+    <string name="widget_favorites_label">Hızlı kişiler</string>
+    <string name="widget_favorites_desc">Ana ekrandan favori kişilerinizi tek dokunuşla arayın</string>
+    <string name="widget_keypad">Tuş takımı</string>
+    <string name="widget_calls">Aramalar</string>
+    <string name="widget_contacts">Kişiler</string>
+    <string name="widget_search">Ara</string>
+    <string name="widget_quick_contacts">Hızlı kişiler</string>
+    <string name="widget_no_favorites">Kişileri açmak için dokunun</string>
+    <string name="widget_refresh">Kişileri yenile</string>
+    <string name="contacts_app_name">Kişiler</string>
+    <string name="shortcut_new_contact">Yeni kişi</string>
+</resources>

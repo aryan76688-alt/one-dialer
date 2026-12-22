@@ -1,0 +1,1375 @@
+{
+  "@@locale": "en",
+  "languageName": "English",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "dismiss": "Dismiss",
+  "dismissMenu": "Dismiss menu",
+  "share": "Share",
+  "more": "More",
+  "back": "Back",
+  "soon": "Soon",
+  "@soon": {
+    "description": "REVIEW: Badge for features not available yet; keep it short"
+  },
+  "all": "All",
+  "selectAll": "Select all",
+  "deselectAll": "Deselect all",
+  "selectItems": "Select items",
+  "search": "Search",
+  "searchContacts": "Search contacts",
+  "clear": "Clear",
+  "clearSearch": "Clear search",
+  "searchByVoice": "Search by voice",
+  "scrollToTop": "Scroll to top",
+  "dateWheelDay": "Day {day}",
+  "@dateWheelDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "dateWheelYear": "Year {year}",
+  "@dateWheelYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "navCalls": "Calls",
+  "navContacts": "Contacts",
+  "returnToCall": "Return to call",
+  "createContact": "Create contact",
+  "showKeypad": "Show keypad",
+  "settingsLanguageHeader": "Language",
+  "settingsAppLanguage": "App language",
+  "settingsAppLanguageSubtitle": "Only changes this app",
+  "settingsLanguageSystem": "Same as phone",
+  "settingsAndroidLanguage": "Android language settings",
+  "settingsAndroidLanguageSubtitle": "Choose the language in Android's settings",
+  "keypadLatinLetters": "Show ABC on keypad",
+  "call": "Call",
+  "message": "Message",
+  "add": "Add",
+  "block": "Block",
+  "unblock": "Unblock",
+  "settings": "Settings",
+  "notes": "Notes",
+  "moreOptions": "More options",
+  "voicemail": "Voicemail",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "durationHoursMinutes": "{hours} hr {minutes} min",
+  "@durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "durationMinutesSeconds": "{minutes} min {seconds} sec",
+  "@durationMinutesSeconds": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "durationSeconds": "{seconds} sec",
+  "@durationSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "privateNumber": "Private number",
+  "appVideo": "{app} video",
+  "@appVideo": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "videoCallOnApp": "Video call on {app}",
+  "@videoCallOnApp": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "callOnApp": "Call on {app}",
+  "@callOnApp": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "callTypeOutgoing": "Outgoing call",
+  "callTypeMissed": "Missed call",
+  "callTypeRejected": "Rejected call",
+  "callTypeBlocked": "Blocked call",
+  "callTypeVoicemail": "Voicemail",
+  "callNotConnected": "(Not connected)",
+  "callTypeIncoming": "Incoming call",
+  "speedDialNoNumber": "No speed dial number",
+  "speedDialAssignPrompt": "Assign a contact to key {digit}?",
+  "@speedDialAssignPrompt": {
+    "placeholders": {
+      "digit": {
+        "type": "String"
+      }
+    }
+  },
+  "assign": "Assign",
+  "couldNotPlaceCall": "Couldn't place the call",
+  "keypadNumberEmpty": "Number, empty. Long-press to paste",
+  "keypadNumber": "Number {number}",
+  "@keypadNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "keypadZeroHint": "0, long-press for plus",
+  "keypadVoicemailHint": "1, long-press for voicemail",
+  "keypadDigitHint": "{digit}, long-press for speed dial",
+  "@keypadDigitHint": {
+    "placeholders": {
+      "digit": {
+        "type": "String"
+      }
+    }
+  },
+  "hideKeypad": "Hide keypad",
+  "callWithSim": "Call with SIM {slot}, {sim}",
+  "@callWithSim": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "sim": {
+        "type": "String"
+      }
+    }
+  },
+  "keypadDeleteHint": "Delete, long-press to clear",
+  "addPause": "Add 2-sec pause",
+  "addWait": "Add wait",
+  "sendMessage": "Send message",
+  "speedDialNumbers": "Speed dial numbers",
+  "speedDialKey": "Speed dial {digit}",
+  "@speedDialKey": {
+    "placeholders": {
+      "digit": {
+        "type": "String"
+      }
+    }
+  },
+  "speedDial": "Speed dial",
+  "speedDialAssignContacts": "Assign contacts",
+  "speedDialRemoved": "Removed {name} from {digit}",
+  "@speedDialRemoved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "digit": {
+        "type": "String"
+      }
+    }
+  },
+  "callLogs": "Call logs",
+  "deleteCallHistory": "Delete call history",
+  "deleteCallsTitle": "{count, plural, =1{Delete call?} other{Delete {count} calls?}}",
+  "@deleteCallsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteCallsMessage": "The selected call history will be removed from this phone.",
+  "couldNotDeleteCalls": "Couldn't delete call history. Try again.",
+  "couldNotDeleteContacts": "Couldn't delete contacts. Try again.",
+  "showAllCalls": "Show all calls",
+  "showAppCallsOnly": "Show app calls only",
+  "showBlockedCalls": "Show blocked calls",
+  "hideBlockedCalls": "Hide blocked calls",
+  "blockNumberTitle": "Block {number}?",
+  "@blockNumberTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "blockNumbersTitle": "{count, plural, =1{Block 1 number?} other{Block {count} numbers?}}",
+  "@blockNumbersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "blockNumbersMessage": "You won't get calls from blocked numbers.",
+  "selectedCount": "{count, plural, other{{count} selected}}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recentsSetDefaultMessage": "Set One Dialer as your default phone app to see recent calls",
+  "setAsDefault": "Set as default",
+  "recentsNoAppCalls": "No app calls",
+  "recentsNoRecentCalls": "No recent calls",
+  "recentsNoMissedCalls": "No missed calls",
+  "recentsFilterMissed": "Missed",
+  "addToContacts": "Add to Contacts",
+  "callDetails": "Call details",
+  "contactLabel": "{label, select, mobile{Mobile} home{Home} work{Work} workMobile{Work mobile} main{Main} phone{Phone} faxHome{Home fax} faxWork{Work fax} faxOther{Other fax} pager{Pager} workPager{Work pager} school{School} car{Car} companyMain{Company main} callback{Callback} assistant{Assistant} birthday{Birthday} anniversary{Anniversary} homepage{Homepage} blog{Blog} profile{Profile} brother{Brother} sister{Sister} child{Child} father{Father} mother{Mother} parent{Parent} friend{Friend} manager{Manager} partner{Partner} relative{Relative} spouse{Spouse} domesticPartner{Domestic partner} referredBy{Referred by} other{Other}}",
+  "@contactLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    },
+    "description": "REVIEW: Android contact field labels (phone, email, event, relation types); several are gendered in Italian (Figlio, Amico)"
+  },
+  "addressLabel": "{label} address",
+  "@addressLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSamsung": "Samsung account",
+  "accountSimServiceNumbers": "SIM service numbers",
+  "accountSimCard": "SIM card",
+  "accountThisDevice": "This device",
+  "contactsCount": "{count, plural, =1{1 contact} other{{count} contacts}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "justOnce": "Just once",
+  "close": "Close",
+  "ok": "OK",
+  "edit": "Edit",
+  "video": "Video",
+  "videoCallMark": "Video call",
+  "wifiCallMark": "Wi-Fi call",
+  "volteCall": "VoLTE call",
+  "vonrCall": "5G voice call",
+  "remove": "Remove",
+  "custom": "Custom",
+  "allow": "Allow",
+  "select": "Select",
+  "merge": "Merge",
+  "import": "Import",
+  "qrScanHint": "Scan with a phone camera to add this contact",
+  "deleteContactTitle": "Delete {name}?",
+  "@deleteContactTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteContactMessage": "This contact will be removed from this phone and from its accounts.",
+  "shareVcf": "vCard file (VCF)",
+  "shareText": "Text",
+  "qrCode": "QR code",
+  "blockContact": "Block contact",
+  "unblockContact": "Unblock contact",
+  "askEveryTime": "Ask every time",
+  "contactNotFound": "Contact not found",
+  "addToFavourites": "Add to favourites",
+  "removeFromFavourites": "Remove from favourites",
+  "defaultNumber": "Default",
+  "ringtone": "Ringtone",
+  "organization": "Work",
+  "website": "Website",
+  "simForCalls": "SIM card for calls",
+  "storageLocations": "Storage locations",
+  "viewAll": "View all",
+  "selectContact": "Select contact",
+  "noMatchingContacts": "No matching contacts",
+  "noCallsWithContact": "No calls with this contact yet",
+  "unlink": "Unlink",
+  "unlinkAll": "Unlink all",
+  "deleteContactsTitle": "{count, plural, =1{Delete contact?} other{Delete {count} contacts?}}",
+  "@deleteContactsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteContactsMessage": "They will be removed from this phone and from their accounts.",
+  "manageContacts": "Manage contacts",
+  "reorderFavourites": "Reorder favourites",
+  "contactsAccessMessage": "Allow access to your contacts to see them here and show names for calls",
+  "alphabetIndex": "Alphabet index",
+  "createNewContact": "Create new contact",
+  "updateExistingContact": "Update existing contact",
+  "customLabel": "Custom label",
+  "noContactsToExport": "No contacts to export",
+  "couldNotOpenFile": "Couldn't open the file",
+  "noContactsInFile": "No contacts in this file",
+  "importContactsTitle": "{count, plural, =1{Import 1 contact?} other{Import {count} contacts?}}",
+  "@importContactsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importContactsMessage": "They will be saved to {account}.",
+  "@importContactsMessage": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsImported": "{count, plural, =1{Contact imported} other{{count} contacts imported}}",
+  "@contactsImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "couldNotImportContacts": "Couldn't import these contacts",
+  "showContactPhotos": "Show contact's profile picture",
+  "onlyContactsWithNumbers": "Only display contacts with numbers",
+  "contactsToDisplay": "Contacts to display",
+  "sortBy": "Sort by",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "nameFormat": "Name format",
+  "firstNameFirst": "First name first",
+  "lastNameFirst": "Last name first",
+  "defaultSaveLocation": "Default save location",
+  "phoneDefault": "Phone default",
+  "importContacts": "Import contacts",
+  "fromVcf": "From a .vcf file",
+  "exportContacts": "Export contacts",
+  "asVcf": "As a .vcf file",
+  "simContacts": "SIM card contacts",
+  "mergeDuplicates": "Merge duplicate contacts",
+  "simReadError": "Couldn't read the SIM card",
+  "simReading": "Reading the SIM card…",
+  "simEmpty": "No contacts on the SIM card",
+  "allSavedInContacts": "All saved in Contacts",
+  "importToContacts": "{count, plural, other{Import {count} to Contacts}}",
+  "@importToContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeGroupTitle": "Merge {count} contacts?",
+  "@mergeGroupTitle": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeGroupMessage": "They become one contact named {name}, with all their numbers and details.",
+  "@mergeGroupMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsMerged": "{count, plural, =1{Contacts merged} other{{count} contacts merged}}",
+  "@contactsMerged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "REVIEW: English \"=1\" means one group merged, check the Italian reads naturally"
+  },
+  "couldNotMergeContacts": "Couldn't merge these contacts",
+  "noDuplicateContacts": "No duplicate contacts",
+  "recentSearches": "Recent searches",
+  "clearAll": "Clear all",
+  "noResultsFound": "No results found",
+  "foundCount": "{count, plural, other{{count} found}}",
+  "@foundCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "removeItem": "Remove {item}",
+  "@removeItem": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "done": "Done",
+  "discard": "Discard",
+  "change": "Change",
+  "contactReadOnly": "This contact's account is read-only, so it can't be changed here",
+  "couldNotSaveContact": "Couldn't save the contact",
+  "alreadySavedAs": "{number} is already saved as {name}.",
+  "@alreadySavedAs": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alreadyInContacts": "{name} is already in your contacts.",
+  "@alreadyInContacts": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alreadyInContactsTitle": "Already in contacts",
+  "saveAnotherAnyway": "{duplicate} Save another contact anyway?",
+  "@saveAnotherAnyway": {
+    "placeholders": {
+      "duplicate": {
+        "type": "String"
+      }
+    }
+  },
+  "saveAnyway": "Save anyway",
+  "saveOrDiscard": "Save your edits?",
+  "couldNotLoadContactRetry": "Couldn't load the contact. Retry",
+  "email": "Email",
+  "addEmail": "Add email",
+  "addWebsite": "Add website",
+  "relationships": "Relationships",
+  "addRelationship": "Add relationship",
+  "showLess": "Show less",
+  "showMore": "Show more",
+  "newContact": "New contact",
+  "addToExistingContact": "Add to existing contact",
+  "editContact": "Edit contact",
+  "couldNotLoadAccounts": "Couldn't load accounts",
+  "loadingAccounts": "Loading accounts…",
+  "saveToAccount": "Save to {account}",
+  "@saveToAccount": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "profilePicture": "Profile picture",
+  "camera": "Camera",
+  "selectPhotos": "Select photos",
+  "deleteProfilePicture": "Delete profile picture",
+  "couldNotOpenCamera": "Couldn't open the camera",
+  "couldNotOpenApp": "Couldn't open the app",
+  "followSystem": "Follow system",
+  "customRingtone": "Custom ringtone",
+  "fromFollowingAccount": "From the following account",
+  "fewerNameFields": "Fewer name fields",
+  "moreNameFields": "More name fields",
+  "namePrefix": "Name prefix",
+  "middleName": "Middle name",
+  "nameSuffix": "Name suffix",
+  "name": "Name",
+  "number": "Number",
+  "workInfo": "Work info",
+  "company": "Company",
+  "jobTitle": "Job title",
+  "department": "Department",
+  "address": "Address",
+  "street": "Street",
+  "city": "City",
+  "stateProvince": "State/Province",
+  "postalCode": "Postal code",
+  "country": "Country",
+  "addAddress": "Add address",
+  "importantDate": "Important date",
+  "importantDates": "Important dates",
+  "addImportantDate": "Add important date",
+  "noGroupsInAccount": "No groups in this account",
+  "groups": "Groups",
+  "enterNumber": "Enter number",
+  "chooseFromContacts": "Choose from contacts",
+  "blockingNeedsScreeningRole": "Set One Dialer as your caller ID & spam app to block these calls",
+  "phoneNumber": "Phone number",
+  "blockAndFilter": "Block & filter",
+  "blockingPaused": "Blocking rules are paused",
+  "blockingPausedSubtitle": "Another app screens your calls. Tap to let One Dialer screen them.",
+  "blockUnknown": "Block unknown/private numbers",
+  "blockUnknownSubtitle": "Callers who hide their number",
+  "blockNonContacts": "Block calls from numbers not in Contacts",
+  "blockNonContactsSubtitle": "Only your contacts can ring you",
+  "blockedNumbers": "Blocked numbers",
+  "blockedCalls": "Blocked calls",
+  "addCall": "Add call",
+  "@addCall": {
+    "description": "REVIEW: In-call control label under a round button; check it fits"
+  },
+  "note": "Note",
+  "editNote": "Edit note",
+  "videoCall": "Video call (Meet)",
+  "switchToVideoCall": "Switch to video call",
+  "carrierVideo": "Carrier video",
+  "cameraNeeded": "Allow the camera to make video calls",
+  "answerAsVoice": "Answer as voice call",
+  "videoRequest": "Switch to a video call?",
+  "accept": "Accept",
+  "switchToVoice": "Switch to voice call",
+  "cameraOff": "Turn camera off",
+  "cameraOn": "Turn camera on",
+  "flipCamera": "Flip camera",
+  "swapVideos": "Swap videos",
+  "incomingVideo": "Video call",
+  "incomingVideoCall": "Incoming video call",
+  "videoUnavailable": "Video calling isn't available",
+  "networkUnreachable": "Couldn't reach the network",
+  "networkBusy": "The network is busy",
+  "noService": "No service",
+  "voiceCall": "Voice call",
+  "mute": "Mute",
+  "@mute": {
+    "description": "REVIEW: In-call control label; AOSP uses \"Disattiva audio\", shortened to fit the button"
+  },
+  "hold": "Hold",
+  "@hold": {
+    "description": "REVIEW: In-call control label; AOSP uses \"Metti in attesa\", shortened to fit the button"
+  },
+  "resume": "Resume",
+  "headset": "Headset",
+  "speaker": "Speaker",
+  "audioPhone": "Phone",
+  "wiredHeadset": "Wired headset",
+  "endCall": "End call",
+  "end": "End",
+  "dialPad": "Dial pad",
+  "callNote": "Call note",
+  "callNoteHint": "Write something to remember from this call",
+  "conferenceCall": "Conference call",
+  "unknown": "Unknown",
+  "lineBusy": "Line busy",
+  "callDeclined": "Call declined",
+  "callCancelled": "Call cancelled",
+  "callFailed": "Call failed",
+  "callEnded": "Call ended",
+  "connected": "Connected",
+  "calling": "Calling",
+  "@calling": {
+    "description": "REVIEW: followed by animated dots while dialing; AOSP uses \"Chiamata in corso\" for both dialing and active calls, \"in uscita\" keeps them apart"
+  },
+  "onHold": "On hold",
+  "phoneCall": "Phone call",
+  "hdCall": "HD call",
+  "switchToOnHold": "Switch to {name}, on hold",
+  "@switchToOnHold": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "switchCall": "Switch",
+  "declineWithSms": "SMS reply",
+  "answer": "Answer",
+  "decline": "Decline",
+  "answerVerb": "answer",
+  "declineVerb": "decline",
+  "swipeUpDownHint": "Swipe up to {up}, down to {down}",
+  "@swipeUpDownHint": {
+    "placeholders": {
+      "up": {
+        "type": "String"
+      },
+      "down": {
+        "type": "String"
+      }
+    }
+  },
+  "swipeUpHint": "Swipe up to {action}",
+  "@swipeUpHint": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "effectsFull": "Full effects",
+  "effectsReduced": "Reduced effects",
+  "effectsOff": "Effects off",
+  "off": "Off",
+  "always": "Always",
+  "whenToAnnounce": "When to announce",
+  "announceOnBluetooth": "When connected to Bluetooth",
+  "announceOnHeadphones": "When headphones are plugged in",
+  "incomingCallReminders": "Incoming calls",
+  "incomingFootnote": "Only for calls that come in while the phone is unlocked.",
+  "banner": "Banner",
+  "answerInBanner": "Keep answered calls in the banner",
+  "answerInBannerSubtitle": "Keep the call small at the top of the screen",
+  "fullScreen": "Full screen",
+  "announceCalls": "Announce incoming calls",
+  "announceCallsSubtitle": "Says the caller's name while it rings",
+  "flashOnCall": "Flash notification",
+  "flashOnCallSubtitle": "Blink the camera flash while a call rings",
+  "systemFlash": "Your phone has its own flash notification",
+  "systemFlashSubtitle": "Turn one off, or both blink. Look in Notifications or Accessibility",
+  "swipeUpToAnswer": "Swipe up to answer",
+  "swipeDownToAnswer": "Swipe down to answer",
+  "answerButtons": "Call screen",
+  "twoButtons": "2 buttons",
+  "oneButton": "1 button",
+  "answerCall": "Answer call",
+  "callScreenEffects": "Call screen effects",
+  "callScreenEffectsSubtitle": "Glass and glow on the call screen",
+  "callScreenAnimations": "Call screen animations",
+  "callScreenAnimationsSubtitle": "Motion when the call screen opens, answers and changes",
+  "hideContactNumbers": "Hide contact phone numbers",
+  "hideContactNumbersSubtitle": "Saved contacts show by name only, also in Calls",
+  "callButtonLabels": "Show button labels",
+  "callButtonLabelsSubtitle": "Words under the call screen's buttons",
+  "callScreenDetails": "Show call details",
+  "callScreenDetailsSubtitle": "Status, country, HD and SIM marks",
+  "proximitySensor": "Proximity sensor",
+  "proximitySensorSubtitle": "Turns the screen off when the phone is at your ear",
+  "callerPhoto": "Caller photo",
+  "callerPhotoSubtitle": "Where a contact’s photo sits on the call screen",
+  "callerPhotoSide": "Beside the name",
+  "callerPhotoStacked": "Above the name",
+  "@callScreenEffectsSubtitle": {
+    "description": "REVIEW: \"Glass and glow\" names the design's frosted-glass look; keep it short"
+  },
+  "secondsCount": "{count, plural, =1{1 second} other{{count} seconds}}",
+  "@secondsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "answerEndCalls": "Answering and ending calls",
+  "vibrateAnswerEnd": "Vibrate when a call is answered or ends",
+  "autoAnswer": "Auto-answer on headphones",
+  "autoAnswerSubtitle": "Bluetooth or wired",
+  "autoAnswerDelay": "Delay auto answer",
+  "replyWithSms": "Reply with SMS",
+  "speakerDefault": "Calls default to speaker",
+  "speakerDefaultSubtitle": "Not when headphones or Bluetooth are connected",
+  "quickDeclineMessage": "Quick decline message",
+  "quickDeclineMessages": "Quick decline messages",
+  "quickDeclineHint": "Sent when you decline a call with a message",
+  "addMessage": "Add message",
+  "settingNotAvailable": "This phone doesn't have that setting",
+  "notDefaultApp": "Not your default phone app",
+  "notDefaultAppSubtitle": "Incoming calls use another app",
+  "notificationsOff": "Notifications are off",
+  "notificationsOffSubtitle": "You won't see incoming or missed calls",
+  "fullScreenOff": "Full-screen calls are off",
+  "fullScreenOffSubtitle": "Incoming calls only show as a notification",
+  "ringPopupOff": "Call pop-ups are off",
+  "ringPopupOffSubtitle": "Incoming calls can't pop up on screen",
+  "xiaomiPopupsOff": "Call screen blocked",
+  "xiaomiPopupsOffSubtitle": "Allow lock screen and pop-up windows in Other permissions",
+  "blockingPausedShort": "Another app screens your calls",
+  "bluetoothNamesHidden": "Bluetooth names hidden",
+  "bluetoothNamesHiddenSubtitle": "Calls can't tell your watch from your earbuds",
+  "fix": "Fix",
+  "callSettings": "Call settings",
+  "needsAttention": "Needs attention",
+  "callerIdentification": "Caller identification",
+  "callerIdSpamApp": "Caller ID & spam app",
+  "carrierSettings": "Carrier-related settings",
+  "softwareUpdate": "Software update",
+  "supportOneDialer": "Support One Dialer",
+  "leaveATip": "Leave a tip",
+  "tipSmall": "Small tip",
+  "tipMedium": "Medium tip",
+  "tipLarge": "Large tip",
+  "tipsLoading": "Loading…",
+  "tipsUnavailable": "Tips aren't available right now. Google Play is needed to leave one.",
+  "tipThanks": "Thank you for supporting One Dialer!",
+  "tipPending": "Your tip is pending. It goes through once the payment clears.",
+  "tipFailed": "The tip didn't go through. You weren't charged.",
+  "supportIntro": "One Dialer is free, with no ads, and it stays that way. Your calls, contacts and call history never leave your phone. If it's useful to you and you'd like to help keep it going, you can leave a one-time tip. Tips don't unlock anything.",
+  "supportThanksTitle": "Thank you for your support",
+  "rateOnPlay": "Rate on Google Play",
+  "shareApp": "Share One Dialer",
+  "shareAppText": "Try One Dialer, a free phone app with no ads: {url}",
+  "@shareAppText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "helpFeedback": "Help & feedback",
+  "privacyPolicy": "Privacy policy",
+  "aboutOneDialer": "About One Dialer",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "openDetails": "Open details",
+  "writeInKeypad": "Write in keypad",
+  "tapRecentCall": "Tap a recent call",
+  "chooseSimForCalls": "Which SIM to call with",
+  "appearance": "Appearance",
+  "lagSuggestMessage": "One Dialer is lagging on this phone. Fewer effects keep it smooth. You can change this in Settings › Display & effects.",
+  "reduce": "Reduce",
+  "reduceVisualEffects": "Reduce visual effects",
+  "displaySize": "Display size",
+  "displaySizeSmall": "Small",
+  "displaySizeDefault": "Default",
+  "displaySizeLarge": "Large",
+  "displaySizeLarger": "Larger",
+  "displaySizeApp": "App size",
+  "displaySizeNavBar": "Navigation bar size",
+  "reduceVisualEffectsSubtitle": "Less blur runs smoother on slower phones",
+  "callScreenEdgeGlow": "Call screen edge glow",
+  "darkModeEdgeGlow": "Glow strength",
+  "edgeGlowClassic": "Classic",
+  "edgeGlowSoft": "Soft",
+  "edgeGlowBold": "Bold",
+  "glassStyle": "Glass style",
+  "navBarFrosted": "Edge glow",
+  "navBarLiquid": "Liquid glass",
+  "navBarGlass": "Glass effect",
+  "navGlassPremium": "Full refraction",
+  "navGlassStandard": "Light",
+  "navGlassAuto": "Automatic",
+  "glassSettings": "Glass & blur",
+  "splashIcon": "App icon on launch screen",
+  "splashIconSubtitle": "Off: a blank screen while the app opens",
+  "liquidGlassOn": "Liquid glass on",
+  "liquidScopeAll": "Everything",
+  "liquidScopeControls": "Nav bar and buttons",
+  "liquidScopeNavbar": "Nav bar only",
+  "glassExperimentalNote": "Liquid glass is experimental and the heaviest style: it needs even more graphics power than Edge glow, which is already demanding. If scrolling stutters, try Nav bar only or Glass effect › Automatic, or go back to Edge glow. On slower phones, Display & effects › Reduce visual effects runs smoothest.",
+  "callsFromOtherApps": "Calls from other apps",
+  "callsFromOtherAppsSubtitle": "Show WhatsApp and other apps' calls in Recents",
+  "manageContactsSubtitle": "Display, save location, import and export, SIM, duplicates",
+  "googleContactsSync": "Google Contacts sync",
+  "googleContactsSyncSubtitle": "Which accounts sync, and backing up phone contacts",
+  "defaultApps": "Default apps",
+  "notifications": "Notifications",
+  "setupTitle": "Set One Dialer as your default phone app",
+  "setupBody": "Needed to make and answer calls, show your call history and contacts, and block numbers.",
+  "settingUp": "Setting up…",
+  "setupDisclosure": "One Dialer uses Phone to make and manage calls on your SIMs, Call history for Recents and missed calls, Contacts for names, photos and search, and Notifications for incoming, ongoing and missed calls. Your calls, call history and contacts never leave your phone. Crash reports (no personal data) help fix bugs.",
+  "@setupDisclosure": {
+    "description": "REVIEW: Google Play prominent disclosure: must match the privacy policy and Android's Italian permission names"
+  },
+  "installedDirectly": "Installed directly",
+  "anotherAppStore": "Another app store",
+  "aboutApp": "About {app}",
+  "@aboutApp": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "updateAvailable": "Update available",
+  "versionUpToDate": "Version up to date",
+  "checkForUpdates": "Check for updates",
+  "checking": "Checking…",
+  "version": "Version",
+  "build": "Build",
+  "installedFrom": "Installed from",
+  "device": "Device",
+  "androidVersion": "Android version",
+  "openSourceLicences": "Open source licences",
+  "copyrightNotice": "Copyright (C) 2026 Syed Arham Raza\nFree software under the GNU General Public License v3.0, with no warranty",
+  "changelog": "Changelog",
+  "installedOn": "Installed {date}",
+  "@installedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "earlierVersions": "Earlier versions",
+  "aboutThisUpdate": "About this update",
+  "reportLag": "Report lag",
+  "reportLagMessage": "Send recent performance timings, screen and action names, and device details to help find slowdowns. Phone numbers, contacts and messages are not included.",
+  "@reportLagMessage": {
+    "description": "REVIEW: Privacy wording: must stay accurate to what the report sends"
+  },
+  "sendReport": "Send report",
+  "reportUnavailable": "Reporting unavailable or recently requested. Try again in a minute.",
+  "reportQueued": "Report queued",
+  "reportQueuedMessage": "Your report is saved for upload when reporting is available. Share this ID with your feedback:\\n\\n{id}",
+  "@reportQueuedMessage": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "copy": "Copy",
+  "paste": "Paste",
+  "copyId": "Copy ID",
+  "reportIdCopied": "Report ID copied",
+  "editSpeedDial": "Edit speed dial",
+  "clearNumber": "Clear number",
+  "changeNumber": "Change number",
+  "numberCopied": "Number copied",
+  "noEmailApp": "No email app found",
+  "noBrowser": "No browser found",
+  "sendFeedback": "Send feedback",
+  "feedbackTypeTitle": "What's it about?",
+  "feedbackBug": "Report a problem",
+  "feedbackIdea": "Suggest an idea",
+  "feedbackQuestion": "Ask a question",
+  "feedbackBugBody": "What happened?\n\n\nWhat did you expect to happen?\n\n\nSteps to make it happen again:\n\n\nDoes it happen every time?\n\n\nA screen recording or screenshot helps a lot.",
+  "developer": "Developer",
+  "joinDiscord": "Join the One Dialer Discord",
+  "joinDiscordSubtitle": "Help, bug reports, ideas and news",
+  "downloadStopped": "The download stopped. Try again when you're connected.",
+  "couldNotInstallUpdate": "Couldn't install the update. Try again.",
+  "updateCancelled": "Update cancelled. You can download it any time from here.",
+  "noInternet": "No internet connection. Connect and try again.",
+  "couldNotDownloadUpdate": "Couldn't download the update. Try again.",
+  "softwareInformation": "Software information",
+  "autoDownload": "Auto download",
+  "downloadAndInstall": "Download and install",
+  "installAndRestart": "Install and restart",
+  "tryAgain": "Try again",
+  "downloading": "Downloading…",
+  "noNetwork": "No network connection",
+  "notFromPlay": "Updates come from Google Play. This copy wasn't installed from Play.",
+  "notFromPlayTitle": "Not from Google Play",
+  "notFromPlayWarning": "This copy wasn't installed from Google Play, so it won't get updates and may have been changed. You can keep using it, or get the official version from the beta.",
+  "keepUsing": "Keep using",
+  "getOfficialVersion": "Get the official version",
+  "couldNotReachPlay": "Couldn't reach Google Play",
+  "softwareVersion": "Software version",
+  "closedBeta": "Closed beta",
+  "newVersionAvailable": "A new version is available",
+  "autoDownloadExplainer": "When One Dialer checks Google Play for updates as you open it. Updates only install when you tap Download and install.",
+  "autoUpdateNeverSubtitle": "Only when you tap Check for updates",
+  "autoUpdateAlwaysSubtitle": "Checking uses very little data",
+  "autoUpdateNever": "Never",
+  "autoUpdateWifiOnly": "Using Wi-Fi only",
+  "autoUpdateAlways": "Using Wi-Fi or mobile data",
+  "displayAndEffects": "Display & effects",
+  "keypadAndRecents": "Keypad & recents",
+  "logIncoming": "Incoming",
+  "logOutgoing": "Outgoing",
+  "logMissed": "Missed",
+  "logRejected": "Rejected",
+  "logBlocked": "Blocked",
+  "logRangFor": "{type} (Rang for {duration})",
+  "@logRangFor": {
+    "description": "A missed or rejected call on the contact page's call history: its type, then how long it rang.",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "record": "Record",
+  "@record": {
+    "description": "Call screen ⋮ menu: start recording the call"
+  },
+  "stopRecording": "Stop recording",
+  "recordSetUpFirst": "Record (set up in Settings)",
+  "@recordSetUpFirst": {
+    "description": "Call screen ⋮ menu while One Recorder isn't set up"
+  },
+  "recordingNow": "Recording",
+  "@recordingNow": {
+    "description": "Screen reader label for the red dot on the call screen"
+  },
+  "callRecording": "Call recording",
+  "@callRecording": {
+    "description": "Settings row and page title"
+  },
+  "recorderApp": "One Recorder",
+  "@recorderApp": {
+    "description": "Name of the companion app; keep in English"
+  },
+  "recorderBothSides": "Records both sides of your calls",
+  "recorderNeedsSetup": "Set up both sides in One Recorder",
+  "recorderHelperStopped": "Both sides is paused: start the helper in One Recorder",
+  "recorderUntrusted": "The recorder works only with One Dialer from Google Play. Install it from Play, or update both apps.",
+  "recordingConsentTitle": "Before you record",
+  "recordingConsentBody": "Recording laws differ by country, and some need everyone on the call to agree. You're responsible for telling the other person and getting their consent. Recordings stay on this phone and are never uploaded.",
+  "recordingConsentAccept": "I understand",
+  "recordings": "Recordings",
+  "noRecordings": "No recordings yet",
+  "noRecordingsSubtitle": "Tap ⋮ › Record on the call screen during a call",
+  "deleteAllRecordings": "Delete all recordings",
+  "deleteAllRecordingsTitle": "Delete all recordings?",
+  "deleteAllRecordingsMessage": "They can't be recovered.",
+  "recordingNotSetUp": "Calls aren't being recorded",
+  "recordingNotSetUpSubtitle": "Auto-record is on, but One Recorder isn't set up",
+  "rename": "Rename",
+  "star": "Star",
+  "unstar": "Unstar",
+  "filterStarred": "Starred",
+  "@filterStarred": {
+    "description": "Recordings filter"
+  },
+  "filterUnknown": "Unknown",
+  "@filterUnknown": {
+    "description": "Recordings filter: numbers without a contact"
+  },
+  "saveToPhone": "Save to phone",
+  "@saveToPhone": {
+    "description": "Copies a recording to the phone's Recordings folder"
+  },
+  "searchRecordings": "Search recordings",
+  "renameRecording": "Rename recording",
+  "recordingsSaved": "{count, plural, =1{Saved to Recordings/One Dialer} other{{count} recordings saved to Recordings/One Dialer}}",
+  "@recordingsSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recordingSaveFailed": "Couldn't save to the phone",
+  "deleteRecordings": "{count, plural, =1{Delete this recording?} other{Delete {count} recordings?}}",
+  "@deleteRecordings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMatchingRecordings": "No matching recordings",
+  "addContact": "Add contact",
+  "autoRecord": "Auto-record",
+  "autoRecordOff": "Off",
+  "autoRecordAll": "All calls",
+  "autoRecordUnknown": "Unknown numbers",
+  "autoRecordContacts": "Selected contacts",
+  "recordTheseContacts": "Contacts to record",
+  "neverRecord": "Never record",
+  "neverRecordSubtitle": "Contacts auto-record always skips",
+  "storageUsed": "Space used",
+  "autoDelete": "Auto-delete",
+  "autoDeleteSubtitle": "Starred recordings are always kept",
+  "autoDeleteNever": "Never",
+  "autoDeleteDays": "After {days} days",
+  "@autoDeleteDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "imeiTitle": "IMEI",
+  "imeiUnavailable": "Android doesn't let apps show the IMEI. You can find it in your phone's settings under About phone.",
+  "aboutPhone": "About phone",
+  "glassStyleSubtitle": "Liquid glass bends what's behind it but uses more power",
+  "darkModeEdgeGlowSubtitle": "How brightly the glass edges glow in dark mode",
+  "liquidGlassOnSubtitle": "Which parts of the app use liquid glass",
+  "navBarGlassSubtitle": "Full refraction looks best; Light runs smoother",
+  "tapRecentCallSubtitle": "What happens when you tap a call in Calls",
+  "callScreenEdgeGlowSubtitle": "How brightly the call buttons' glass edges glow",
+  "answerButtonsSubtitle": "Answer style, effects, button labels, photo, background",
+  "incomingCallsSubtitle": "Banner or full screen, announce caller, flash",
+  "answerEndCallsSubtitle": "Vibration, auto-answer, SMS replies, speaker",
+  "sectionCalls": "Calls",
+  "sectionMakingCalls": "Making calls",
+  "sectionBlocking": "Privacy and blocking",
+  "sectionDisplay": "Display",
+  "sectionSystem": "Contacts and system",
+  "androidSettings": "Android settings",
+  "callRecordingSubtitle": "Auto-record, recordings, auto-delete",
+  "blockAndFilterSubtitle": "Blocklist, unknown and private numbers",
+  "contactsSettingsSubtitle": "Which contacts show, Google sync",
+  "androidSettingsSubtitle": "Notifications, default apps, carrier",
+  "searchSettings": "Search settings",
+  "carrierSettingsSubtitle": "Call forwarding, call waiting and caller ID",
+  "callBackground": "Call background",
+  "callBackgroundAllSubtitle": "For every call, unless a contact has its own",
+  "callBackgroundDefault": "Default",
+  "callBackgroundColour": "Colour",
+  "callBackgroundPhoto": "Photo",
+  "callBackgroundAurora": "Aurora",
+  "callBackgroundAuto": "Auto",
+  "callBackgroundAutoNote": "Auto: every caller gets their own colours, from their contact photo or their name.",
+  "callBackgroundColourNote": "Every call uses this colour.",
+  "callBackgroundChangePhoto": "Change photo",
+  "callBackgroundPhotoBackupNote": "Photos are saved only on this phone. To keep them after reinstalling One Dialer or on a new phone,",
+  "callBackgroundPhotoBackupLink": "back up your settings",
+  "callBackgroundSoft": "Blur & dim",
+  "callBackgroundSoftSubtitle": "Softens the photo behind the call",
+  "callBackgroundContactPhoto": "Contact's photo",
+  "callBackgroundContactPhotoSubtitle": "Android keeps contact photos small; choose a photo for a sharper one",
+  "callBackgroundSameAsAll": "Same as all calls",
+  "callBackgroundAllNote": "A contact with their own call background, set on their contact page, uses it instead.",
+  "callBackgroundContactNote": "Used for this contact instead of the call background for all calls.",
+  "backUpRestore": "Back up & restore",
+  "backUpRestoreSubtitle": "Settings, call notes and backgrounds in one file",
+  "backUpNow": "Back up now",
+  "lastBackup": "Last backup: {time}",
+  "@lastBackup": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupNever": "Not backed up yet",
+  "restoreBackup": "Restore",
+  "restoreBackupSubtitle": "Pick a backup file",
+  "autoBackup": "Auto backup",
+  "backupFrequency": "Frequency",
+  "backupEveryDay": "Every day",
+  "backupEvery3Days": "Every 3 days",
+  "backupEveryWeek": "Every week",
+  "backupEveryMonth": "Every month",
+  "backupLocation": "Location",
+  "backupLocationNone": "Choose a folder; Documents is a good place",
+  "backupFailed": "The last backup failed. Tap Location to choose the folder again.",
+  "backupFootnote": "Your settings, speed dial, call notes and call backgrounds with their photos, in one file that each backup replaces. Auto backup runs when you open One Dialer or a call ends.",
+  "backedUp": "Backed up",
+  "couldNotBackUp": "Couldn't back up to that folder",
+  "importSettingsTitle": "Replace your settings?",
+  "importSettingsMessage": "Your settings, speed dial, call notes and call backgrounds are replaced by the ones in the file. One Dialer then restarts.",
+  "importSettingsInCall": "Settings can't be imported during a call",
+  "notASettingsFile": "This isn't a One Dialer settings file",
+  "endHeldCall": "End call with {name}",
+  "@endHeldCall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "fullScreenAsk": "Incoming calls only show in the notification shade. On the next page, turn on full-screen notifications for One Dialer. If it already looks on, turn it off and on again.",
+  "xiaomiPopupsAsk": "Incoming calls can't open the call screen. On the next page, under Other permissions, allow Show on Lock screen and Display pop-up windows while running in the background.",
+  "notNow": "Not now",
+  "vipCalls": "VIP calls",
+  "vipCallsSubtitle": "Ring even on Silent or Vibrate",
+  "vipRing": "Ring on Silent for VIPs",
+  "vipRingSubtitle": "Ring even on Silent or Vibrate, then switch back",
+  "vipFavourites": "Include favourites",
+  "vipFavouritesSubtitle": "Your starred contacts count as VIPs",
+  "vipContacts": "VIP contacts",
+  "vipNeedsAccess": "VIP calls can't ring on Silent",
+  "vipNeedsAccessSubtitle": "Allow call screening and Do Not Disturb access",
+  "vipDndHint": "With Do Not Disturb on, allow starred contacts in its settings.",
+  "rowCallButton": "Call button on rows",
+  "rowCallButtonSubtitle": "A call button on every row in Calls",
+  "swipeToCall": "Swipe to call or message",
+  "swipeToCallSubtitle": "Swipe a row right to call, left to message",
+  "clearDefault": "Clear default",
+  "swipeStyle": "Swipe style",
+  "swipeStyleSamsung": "Samsung",
+  "swipeStylePill": "Glass button",
+  "swipeStyleFlat": "Flat",
+  "quickCalling": "Quick calling",
+  "quickCallingSubtitle": "What a tap or swipe on a call does",
+  "useRecentSim": "Use the recent SIM",
+  "simSameAsPhone": "Same as phone",
+  "alwaysSim": "Always {sim}",
+  "keypadSimButtons": "Two Call buttons",
+  "keypadSimButtonsSubtitle": "One for each SIM, instead of a single Call button",
+  "keypadSimButtonsOneSim": "Only on phones with two SIMs",
+  "simpleKeypad": "Simple keypad",
+  "keypadStyleButtons": "Buttons",
+  "keypadStyleSimple": "Simple",
+  "keypadSettings": "Keypad",
+  "keypadSettingsSubtitle": "Two Call buttons, simple keypad, speed dial",
+  "phoneDefaultSim": "Phone's default SIM",
+  "simRulesHint": "A contact's own SIM, set on their page, always comes first.",
+  "callButtonStyle": "Call button style",
+  "callButtonTint": "Soft tint",
+  "callButtonGlyph": "Glyph only",
+  "callButtonLit": "Green circle",
+  "tapAlreadyCalls": "Tapping a call already calls",
+  "simCards": "SIM cards",
+  "groupByContact": "Group by contact",
+  "dontGroupByContact": "Don't group by contact",
+  "keypadAndContacts": "Keypad and contacts",
+  "swipeToCallSim": "Swipe to call",
+  "sameAsKeypad": "Same as keypad and contacts",
+  "tapSimUnused": "Used only when Tap a recent call is set to Call, in Quick calling",
+  "swipeSimUnused": "Used only when Swipe to call is on, in Quick calling",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingStart": "Get started",
+  "onboardingLookTitle": "Make it yours",
+  "onboardingLookBody": "Pick the app's language and whether it's light or dark.",
+  "onboardingAnswerTitle": "Answering calls",
+  "onboardingAnswerBody": "Choose how incoming calls look and how you answer them.",
+  "onboardingHealthTitle": "Ready for calls",
+  "onboardingHealthBody": "Incoming calls need these from Android. Tap one to fix it.",
+  "onboardingAllSet": "All set",
+  "onboardingCallingTitle": "Making calls",
+  "onboardingCallingBody": "Choose the SIM for calls and what a tap or swipe on a call does.",
+  "mergeDuplicatedNames": "Merge duplicated names",
+  "mergeDuplicatedNumbers": "Merge duplicated numbers",
+  "manuallyMergeDuplicates": "Manually merge duplicates",
+  "sameNumberContacts": "Contacts with the same number",
+  "sameNameContacts": "Contacts with the same name",
+  "groupCount": "{count, plural, =1{1 group} other{{count} groups}}",
+  "@groupCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeManually": "Merge manually",
+  "manualMergingDetails": "Manual merging details",
+  "nameRequired": "Name (required)",
+  "numbersSelectMany": "Number (can select more than one)",
+  "mergeDeletesNumbers": "{count, plural, =1{The unticked number will be deleted from the contact.} other{The {count} unticked numbers will be deleted from the contact.}}",
+  "@mergeDeletesNumbers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "blockCalls": "Block calls",
+  "blocklist": "Blocklist",
+  "blocklistSubtitle": "Numbers that are always blocked",
+  "allowlist": "Allowlist",
+  "allowlistSubtitle": "Numbers that are never blocked",
+  "none": "None",
+  "noNumbers": "No numbers",
+  "blockByPrefix": "Block by prefix",
+  "numberPrefix": "Number prefix, e.g. 0300",
+  "startsWith": "Starts with {prefix}",
+  "@startsWith": {
+    "placeholders": {
+      "prefix": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFromBlocklist": "{count, plural, =1{Remove 1 number from the blocklist?} other{Remove {count} numbers from the blocklist?}}",
+  "@removeFromBlocklist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "removeFromAllowlist": "{count, plural, =1{Remove 1 number from the allowlist?} other{Remove {count} numbers from the allowlist?}}",
+  "@removeFromAllowlist": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContactNumbers": "{count, plural, =1{Search within 1 contact number} other{Search within {count} contact numbers}}",
+  "@searchContactNumbers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "unofficialBuildTitle": "Unofficial build",
+  "unofficialBuildCredit": "Based on One Dialer by Syed Arham Raza, github.com/syedarhamraza/one-dialer",
+  "unofficialBuildNotice": "Unofficial build. Based on One Dialer by Syed Arham Raza, github.com/syedarhamraza/one-dialer",
+  "mergeAll": "Merge all ({count})",
+  "@mergeAll": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeGroupsTitle": "Merge {count} contacts into {groups}?",
+  "@mergeGroupsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "groups": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeGroupsMessage": "Each group becomes one contact, with all its numbers and details.",
+  "privacySecurity": "Privacy & security",
+  "privacySecuritySubtitle": "App lock, private vault",
+  "appLock": "App lock",
+  "appLockSubtitle": "Ask for your fingerprint, face or screen lock to open One Dialer",
+  "appLockNeedsScreenLock": "Set a screen lock in your phone's settings first",
+  "appLockCalls": "Calls still ring and can be answered while the app is locked.",
+  "lockAfter": "Lock",
+  "lockImmediately": "Immediately",
+  "lockAfterOneMinute": "After 1 minute",
+  "lockAfterFiveMinutes": "After 5 minutes",
+  "appLocked": "One Dialer is locked",
+  "unlock": "Unlock",
+  "unlockOneDialer": "Unlock One Dialer",
+  "privateVault": "Private vault",
+  "privateVaultSubtitle": "Contacts and calls that only One Dialer can see",
+  "unlockPrivateVault": "Unlock private vault",
+  "moveToVault": "Move to private vault",
+  "moveToVaultTitle": "Move {name} to the private vault?",
+  "@moveToVaultTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moveToVaultMessage": "The contact and its call history leave your phone's contacts and call log, so other apps can't see them. Calls from it still ring and show its name.",
+  "move": "Move",
+  "movedToVault": "Moved to private vault",
+  "moveOutOfVault": "Move back to contacts",
+  "movedOutOfVault": "Moved back to contacts",
+  "couldNotOpenVault": "Couldn't update the private vault",
+  "deleteFromVaultMessage": "Deletes the contact and its calls from the vault for good.",
+  "vaultEmpty": "No private contacts yet. Open a contact and choose ⋮ › Move to private vault.",
+  "vaultCalls": "Call history",
+  "vaultImport": "Import into vault",
+  "vaultExportMessage": "The exported file isn't encrypted: anyone who has it can read these contacts.",
+  "vaultUninstallNote": "The vault is kept only on this phone, encrypted, and is never backed up. Uninstalling One Dialer or clearing its data deletes it, so export it first.",
+  "appLockedHint": "Use your fingerprint, face or screen lock to open it",
+  "recentsFilterOutgoing": "Outgoing",
+  "recentsFilterIncoming": "Incoming",
+  "recentsNoOutgoingCalls": "No outgoing calls",
+  "recentsNoIncomingCalls": "No incoming calls",
+  "bubbleMute": "Mute",
+  "bubbleUnmute": "Unmute",
+  "bubbleEnd": "End",
+  "postCallSave": "Save",
+  "postCallBlock": "Block",
+  "postCallNote": "Note",
+  "postCallRemind": "Remind",
+  "remindIn15m": "Remind in 15 min",
+  "remindIn1h": "Remind in 1 hour",
+  "callbackScheduled": "Callback reminder set",
+  "manageParticipants": "Manage participants",
+  "participantsCount": "{count, plural, one {1 participant} other {{count} participants}}",
+  "@participantsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "separateCall": "Separate",
+  "dropCall": "Drop",
+  "mergeCalls": "Merge calls",
+  "autoRedialCountdown": "Redialling {attempt}/{total} in {seconds}s",
+  "@autoRedialCountdown": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "autoRedialNow": "Retry now",
+  "pocketModeActive": "Pocket guard active",
+  "callStats": "Call stats",
+  "totalTalkTime": "Total talk time",
+  "outgoingTime": "Outgoing",
+  "incomingTime": "Incoming",
+  "topContacts": "Top contacts",
+  "filterRangeAll": "All time",
+  "filterRangeToday": "Today",
+  "filterRange7Days": "7 days",
+  "filterRange30Days": "30 days",
+  "filterHasNote": "Has note",
+  "exportHistory": "Export call history",
+  "exportCsv": "Export CSV",
+  "exportJson": "Export JSON",
+  "exportedNothing": "No calls to export",
+  "exportContactHistory": "Export history & notes",
+  "dialingRules": "Dialing rules",
+  "dialingRulesSubtitle": "Route calls by prefix, country code or favourites",
+  "addDialingRule": "Add dialing rule",
+  "rulePatternHint": "Prefix or wildcard (e.g. +1800*)",
+  "ruleFavoritesGroup": "Favourites group",
+  "noDialingRules": "No dialing rules yet",
+  "ruleUseSim": "Use SIM",
+  "burstAllow": "Allow repeated unknown callers",
+  "burstAllowSubtitle": "Let the same number ring if it calls twice within 3 minutes",
+  "quietHours": "Quiet hours schedule",
+  "quietHoursSubtitle": "Silence unknown callers during scheduled hours",
+  "quietHoursRange": "Quiet window",
+  "quietAllowVips": "Let VIPs & favourites ring",
+  "wildcardPrefixHint": "Prefix, wildcard (+1800*), or regex:",
+  "vibrateOnAnswer": "Vibrate when answered",
+  "flipToSilence": "Flip to silence",
+  "flipToSilenceSubtitle": "Place the phone face down to silence an incoming call",
+  "raiseToAnswer": "Raise to ear to answer",
+  "raiseToAnswerSubtitle": "Bring an upright ringing phone to your ear to answer",
+  "pocketGuard": "Pocket touch guard",
+  "pocketGuardSubtitle": "Lock swipe answers while the top sensor is covered",
+  "autoRedial": "Auto-redial when busy",
+  "autoRedialSubtitle": "Automatically retry unsuccessful busy calls",
+  "autoRedialAttempts": "Max retries",
+  "dynamicAccent": "Dynamic wallpaper accent",
+  "dynamicAccentSubtitle": "Tint the backdrop with your wallpaper seed colour",
+  "zeroJankMode": "Zero-jank performance mode",
+  "zeroJankModeSubtitle": "Isolate list rows and bound avatar memory cache",
+  "encryptBackups": "Encrypt backups",
+  "encryptBackupsSubtitle": "Protect backup archives with AES-256 passphrase",
+  "enterPassphrase": "Enter passphrase",
+  "passphraseRequired": "Backup passphrase required",
+  "wrongPassphrase": "Incorrect passphrase",
+  "blurBackground": "Background blur",
+  "blurBackgroundSubtitle": "Blur behind keypad sheet and floating menus",
+  "blurStrength": "Blur intensity",
+  "blurSoft": "Soft",
+  "blurMedium": "Balanced",
+  "blurStrong": "Strong",
+  "keypadSpacing": "Keypad spacing",
+  "keypadSpacingSubtitle": "Compact size when idle and button spacing",
+  "keypadSpacingCompact": "Compact",
+  "keypadSpacingNormal": "Balanced",
+  "keypadSpacingSpacious": "Spacious",
+  "swipeRightAction": "Swipe right action",
+  "swipeLeftAction": "Swipe left action",
+  "whatsappCall": "WhatsApp call",
+  "whatsappMessage": "WhatsApp msg",
+  "sendReview": "Send review"
+}
