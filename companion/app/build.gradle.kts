@@ -69,10 +69,10 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core:1.18.0")
+    implementation("androidx.core:core:1.20.0")
     // Both sides: pairs with Wireless debugging and starts the shell helper (shell/Adb.kt).
     implementation("com.github.MuntashirAkon:libadb-android:3.1.1")
     implementation("com.github.MuntashirAkon:sun-security-android:1.1") // the pairing certificate
-    implementation("org.conscrypt:conscrypt-android:2.5.3") // TLS 1.3 key export for pairing
+    implementation("org.conscrypt:conscrypt-android:2.10.0") // TLS 1.3 key export for pairing
     testImplementation("junit:junit:4.13.2")
 }
